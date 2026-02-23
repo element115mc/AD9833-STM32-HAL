@@ -25,10 +25,9 @@ void AD9833_WaveSeting(double frequence,unsigned int frequence_SFR,unsigned int 
 
 /*
 * 项目名称：AD9833 HAL驱动库
-* 创建人：element115mc(QQ:78039229)
-* 辅助研发：某科学の超MOSFET（QQ:2469514201）
-* 授权发布：淘宝:荣洋电子商务商行（QQ:2456640595）
+* 创建人：element115mc
 * 创建时间：2024/11/19 21：06
+*最后修改时间：2026/02/24 00：22
 * 版本：V2.0
 * 说明：
 		1.使用HAL库
