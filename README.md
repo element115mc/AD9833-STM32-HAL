@@ -1,6 +1,6 @@
 # AD9833-STM32-HAL
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+
 ![STM32](https://img.shields.io/badge/STM32-F103C8-blue)
 ![HAL](https://img.shields.io/badge/library-HAL-green)
 
